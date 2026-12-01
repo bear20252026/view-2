@@ -204,7 +204,7 @@ const draco = new DRACOLoader().setDecoderPath("./vendor/three/addons/libs/draco
 const loader = new GLTFLoader().setDRACOLoader(draco);
 
 const [mapJson, hardwareData, cableData, reliefData] = await Promise.all(["./parts_map.json?v=20260914-hinge-slot", "./hardware.json?v=20260914-hinge-slot", "./cable_routes.json?v=20260914-hinge-slot", "./case_reliefs.json?v=20260914-hinge-slot"].map(url => fetch(url).then(r => { if (!r.ok) throw Error("Load failed: " + url); return r.json(); })));
-const gltf = await loader.loadAsync("./" + (mapJson.meta.glb || "skeleton.glb") + "?v=20260914-hinge-slot");
+const gltf = await loader.loadAsync("./" + (mapJson.meta.glb || "skeleton.glb") + "?v=20261201-draco");
 parts_map = mapJson;
 
 const meshes = {};
