@@ -1,0 +1,9 @@
+node_modules/
+renders/
+work-*/
+.hyperframes/
+.*hf-transaction*/
+hf-ffmpeg-cwd-*/
+test*.mp4
+seg*.mp4
+*.debug/
